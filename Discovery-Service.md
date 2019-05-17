@@ -1,0 +1,1 @@
+The `DiscoveryService` regularly executes a configured `Scan`.
