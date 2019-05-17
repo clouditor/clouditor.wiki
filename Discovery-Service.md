@@ -1,1 +1,0 @@
-The `DiscoveryService` regularly executes a configured `Scan`. It holds a `SubmissionPublisher`, which to submit `DiscoveryResult` objects discovered by a `Scanner`.
