@@ -6,4 +6,8 @@
 * ...
 
 # Requirements
+* Multi-Cloud
+* Metrics
+* Connection to external measurement tools
+* Policies
 
