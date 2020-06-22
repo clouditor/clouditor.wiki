@@ -9,7 +9,6 @@
 * Multi-Cloud
 * Policies
 * Trustworthy Evidence Storage
-
 * Discovery of cloud resources (as in v1)
 * Evaluation: 
   * Calculate metrics, e.g. regarding RBAC role assignments, blob containers, ...
