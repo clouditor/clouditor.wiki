@@ -7,7 +7,11 @@
 
 # Requirements
 * Multi-Cloud
-* Metrics
-* Connection to external measurement tools
 * Policies
 * Trustworthy Evidence Storage
+
+* Discovery of cloud resources (as in v1)
+* Evaluation: 
+  * Calculate metrics, e.g. regarding RBAC role assignments, blob containers, ...
+    * OR take metrics/measurements from external tools
+  * Evaluate detection rules (i.e. evaluate if a measurement is good/bad)
