@@ -19,12 +19,22 @@ Switching roles can be done via
 How it works (see also this [answer on stackoverflow](https://stackoverflow.com/a/50083442)):
 * The Security Token Session (STS) provides the CLOUDITOR with temporary credentials consisting of an access key (beginning with ASIA), a secret, and additionally a security token
 * The CLOUDITOR uses these credentials to switch to the role of DEV, which was created in step 1 and has the permissions from step 2
+* No additional costs emerge for assuming roles
 
 
 
 Note: AWS Organizations isn't necessary
 
 ## :x: [AWS Resource Access Manager](https://aws.amazon.com/ram/)
+"AWS Resource Access Manager (RAM) is a service that enables you to easily and securely share AWS resources with any AWS account or within your AWS Organization. [...] share those resources across accounts in three simple steps: create a Resource Share, specify resources, and specify accounts."
+
+* Supports organization units (OUs) as principals (better manageable, e.g. put PROD and NON-PROD under one OU)
+* CLOUDITORs access is constrained through its policies and SCPs
+* Limits for number of resources and principals
+* No costs emerge for using AWS RAM
+* **Which services** can be shared to what extent is **limited** (see [Shareable AWS resources](https://docs.aws.amazon.com/ram/latest/userguide/shareable.html)), e.g. DynamoDB or S3 aren't supported.
+
+
 ## :x: AWS Config
 ## AWS Organizations
 ## Roles vs resource-based policies
