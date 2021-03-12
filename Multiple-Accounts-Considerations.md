@@ -35,7 +35,7 @@ Note: AWS Organizations isn't necessary
 * **Which services** can be shared to what extent is **limited** (see [Shareable AWS resources](https://docs.aws.amazon.com/ram/latest/userguide/shareable.html)), e.g. DynamoDB or S3 aren't supported.
 
 
-## :x: AWS Config
+## :x: [AWS Config](https://aws.amazon.com/config/)
 ## AWS Organizations
 ## Roles vs resource-based policies
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_compare-resource-policies.html
