@@ -36,6 +36,13 @@ Note: AWS Organizations isn't necessary
 
 
 ## :x: [AWS Config](https://aws.amazon.com/config/)
+
+* Costs based on number of rule and conformance pack evaluations
+* There are AWS Managed Config Rules and Custom Config Rules
+* NOT TESTED YET
+
+
+
 ## AWS Organizations
 ## Roles vs resource-based policies
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_compare-resource-policies.html
