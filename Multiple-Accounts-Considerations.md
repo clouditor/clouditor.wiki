@@ -23,7 +23,9 @@ How it works (see also this [answer on stackoverflow](https://stackoverflow.com/
 
 
 
-Note: AWS Organizations isn't necessary
+Notes:
+* AWS Organizations isn't necessary
+* Roles only within a single partition, e.g. no cross account access between aws and aws-cn (China) partition possible.
 
 ## :x: [AWS Resource Access Manager](https://aws.amazon.com/ram/)
 "AWS Resource Access Manager (RAM) is a service that enables you to easily and securely share AWS resources with any AWS account or within your AWS Organization. [...] share those resources across accounts in three simple steps: create a Resource Share, specify resources, and specify accounts."
@@ -43,7 +45,6 @@ Note: AWS Organizations isn't necessary
 
 
 
-## AWS Organizations
-## Roles vs resource-based policies
-https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_compare-resource-policies.html
+## Via AWS Organizations
+Besides assuming roles (which does not need an AWS Organization), there is no mechanism in an AWS Organization to delegate access (e.g. via policy inheritance).
 # Azure
