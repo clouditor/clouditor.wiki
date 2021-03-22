@@ -1,7 +1,7 @@
 In the following, potential ways to implement multiple accounts (#88) are listed for AWS and Azure respectively.
 They are either applicable (:heavy_check_mark:) or not (:x:) in the context of the clouditor.
 
-Goal: Account A (e.g. DEV account) wants to allow Account B (CLOUDITOR account) read access to A's resources
+Goal: Account A (e.g. DEV account) allows Account B (CLOUDITOR account) read access to A's resources
 
 # AWS
 ## :heavy_check_mark: Assuming Roles
@@ -48,3 +48,8 @@ Notes:
 ## :x: Via AWS Organizations
 Besides assuming roles (which does not need an AWS Organization), there is no mechanism in an AWS Organizations to delegate access (e.g. via policy inheritance).
 # Azure
+
+# Changes
+* Updating UI such that it can set up multiple cloud accounts and show the respective scans for the different accounts
+* Data model updates: Right now, only one account per cloud can be stored in the DB.
+* Discovering and scanning have to be adapted to handle multiple accounts
