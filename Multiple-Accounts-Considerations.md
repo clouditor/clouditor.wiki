@@ -45,6 +45,6 @@ Notes:
 
 
 
-## Via AWS Organizations
+## :x: Via AWS Organizations
 Besides assuming roles (which does not need an AWS Organization), there is no mechanism in an AWS Organization to delegate access (e.g. via policy inheritance).
 # Azure
