@@ -7,6 +7,7 @@ Each collector hold a global *configuration* which comprises the following infor
 A *discoverer* is a sub-module of the collector that is in charge of the actual discovery process and talks to the Cloud provider API. The discover logic is specific to the Cloud provider but the following configuration is common to each discoverer:
 * Which Cloud providers should be discovered, determined by the type of the discoverer
 * The credentials to access the API of the cloud provider
+* An interval at which the discoverer runs
 * A possible filter, e.g. to only retrieve resources from certain resource groups
 * A "link" to a target Cloud service, as defined in the Orchestrator
 
