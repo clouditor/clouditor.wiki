@@ -12,7 +12,7 @@ A *discoverer* is a sub-module of the collector that is in charge of the actual 
 * A "link" to a target Cloud service, as defined in the Orchestrator
 
 Open Questions:
-* Can one collector discover more than one account of a particular cloud provider? If yes, how can we provide the credentials?
+* Can one collector discover more than one account of a particular cloud provider? If yes, how can we provide the credentials? It would make it easier, if we do not allow this and instead specify that an additional collector is needed.
 
 ## Communication with Evidence Store
 
