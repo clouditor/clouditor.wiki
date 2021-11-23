@@ -26,21 +26,31 @@ Should the collector somehow "register" itself at the orchestrator, so that he k
 
 ## Discussion 
 
-# Assumptions
-
-(For now): Direct, bi-directional communication between orchestrator and collector is possible
+For simplicity reasons, we want to support collectors that are not directly reachable by the orchestrator. This means, that all communication is initiated by the collector and the orchestrator needs to wait for the collector to reach out again.
 
 # Collector
+
+Collector ID. Needs to be generated on first launch and ideally stored somewhere, so that it is available on each consequent launch of the collector and it should be consistent across launches.
 
 Different states:
 
 ## UNINITIALIZED
 
-This is the "start-up" state. The collector will try to connect an orchestrator to "register" itself or to update its existing registration. If the communication to the orchestrator is available, it will be retired (indefinitely?). Otherwise, the state will jump to CONNECTED
+This is the "start-up" state. The collector will try to connect to an orchestrator to "register" itself (using its collector ID) or to update its existing registration. If the communication to the orchestrator is not available, it will be retried (indefinitely?). 
 
-## CONNECTED
+Depending on the reply, the following state change occur:
+* If the orchestrator has already assigned the collector (ID) to a target service (ID), we are changing to ASSIGNED
+* If collector (ID) is not yet assigned, we are going to the state UNASSIGNED
 
-Connected means, that we have established a connection to an orchestrator, but have not been assigned to a target cloud service, yet. We are waiting for a trigger by the orchestrator.
+## UNASSIGNED
+
+This means, that we have once successfully established a connection to an orchestrator, but have not been assigned to a target cloud service, yet. We are waiting for the orchestrator (or a human operating the orchestrator) to do so. We will retry with an `AssignmentRequest` until we get one. If during this request, the connection to the orchestrator fails, e.g. because of a network error, we go back to the UNINITIALIZED state.
+
+Note: The UNINITIALIZED and UNASSIGNED states might be very similar (expect maybe the retry patterns) and could possible be merged.
+
+## ASSIGNED
+
+Yeah, all systems are Go.
 
 - CONFIGURED
 - ACTIVE
