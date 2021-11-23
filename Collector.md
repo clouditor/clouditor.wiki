@@ -21,3 +21,30 @@ The collector will send its discovered evidence to the evidence store using the 
 ## Communication with the Orchestrator
 
 Should the collector somehow "register" itself at the orchestrator, so that he knows that its active?
+
+--
+
+## Discussion 
+
+# Assumptions
+
+(For now): Direct, bi-directional communication between orchestrator and collector is possible
+
+# Collector
+
+Different states:
+
+## UNINITIALIZED
+
+This is the "start-up" state. The collector will try to connect an orchestrator to "register" itself or to update its existing registration. If the communication to the orchestrator is available, it will be retired (indefinitely?). Otherwise, the state will jump to CONNECTED
+
+## CONNECTED
+
+Connected means, that we have established a connection to an orchestrator, but have not been assigned to a target cloud service, yet. We are waiting for a trigger by the orchestrator.
+
+- CONFIGURED
+- ACTIVE
+
+
+# Orchestrator
+
