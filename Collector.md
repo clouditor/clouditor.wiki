@@ -28,11 +28,9 @@ Should the collector somehow "register" itself at the orchestrator, so that he k
 
 For simplicity reasons, we want to support collectors that are not directly reachable by the orchestrator. This means, that all communication is initiated by the collector and the orchestrator needs to wait for the collector to reach out again.
 
-# Collector
-
 Collector ID. Needs to be generated on first launch and ideally stored somewhere, so that it is available on each consequent launch of the collector and it should be consistent across launches.
 
-Different states:
+### States
 
 ## UNINITIALIZED
 
@@ -50,11 +48,5 @@ Note: The UNINITIALIZED and UNASSIGNED states might be very similar (expect mayb
 
 ## ASSIGNED
 
-Yeah, all systems are Go.
-
-- CONFIGURED
-- ACTIVE
-
-
-# Orchestrator
+Yeah, all systems are Go. The collector can collect evidences, either continuously (e.g. Clouditor) or once (Codyze) and send its evidences to the assessment tool as well as to the evidence store.
 
