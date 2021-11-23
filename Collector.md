@@ -44,7 +44,7 @@ Depending on the reply, the following state change occur:
 
 ## UNASSIGNED
 
-This means, that we have once successfully established a connection to an orchestrator, but have not been assigned to a target cloud service, yet. We are waiting for the orchestrator (or a human operating the orchestrator) to do so. We will retry with an `AssignmentRequest` until we get one. If during this request, the connection to the orchestrator fails, e.g. because of a network error, we go back to the UNINITIALIZED state.
+This means, that we have once successfully established a connection to an orchestrator, but have not been assigned to a target cloud service, yet. We are waiting for the orchestrator (or a human operating the orchestrator) to do so. We will retry with an `AssignmentRequest` until we get one. If during this request, the connection to the orchestrator fails, e.g. because of a network error, we go back to the UNINITIALIZED state. The `AssignmentResponse` will contain additional configuration parameters, such as the target cloud service (ID) this collector should collect evidences for, as well as the URL for the next assessment tool and the evidence store.
 
 Note: The UNINITIALIZED and UNASSIGNED states might be very similar (expect maybe the retry patterns) and could possible be merged.
 
