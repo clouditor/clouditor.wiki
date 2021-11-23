@@ -30,6 +30,8 @@ For simplicity reasons, we want to support collectors that are not directly reac
 
 Collector ID. Needs to be generated on first launch and ideally stored somewhere, so that it is available on each consequent launch of the collector and it should be consistent across launches.
 
+For now, all Cloud service specific configuration, e.g. credentials need to be configured (manually) on the collector. Currently, all service specific discoverers are tried. If they fail they are de-activated. In the future, we might want to make this more configurable.
+
 ### States
 
 ## UNINITIALIZED
