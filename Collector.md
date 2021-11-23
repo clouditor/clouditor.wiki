@@ -50,3 +50,6 @@ Note: The UNINITIALIZED and UNASSIGNED states might be very similar (expect mayb
 
 Yeah, all systems are Go. The collector can collect evidences, either continuously (e.g. Clouditor) or once (Codyze) and send its evidences to the assessment tool as well as to the evidence store.
 
+## Optional. Trigger API in Collector
+
+Optionally, the collector itself could offer a small API that the orchestrator could use to trigger the state changes instead of waiting. This requires bi-directional communication between orchestrator and collector.
