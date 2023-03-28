@@ -1,6 +1,7 @@
 # Convention.md
 * "Struct XXX has methods on both value and pointer receivers. Such usage is not recommended by the Go Documentation."
 * svc as abbreviation for `Service` struct
+* No exported struct should start with the package name to avoid repetition
 
 # Architecture.md
 * Description of the general architecture structure
@@ -24,5 +25,6 @@
 * Commit naming: <Verb in presence>, max 50 chars
 * I would like scope prefix: <Scope>:<Verb>... but others not since we use labels but these labels you can't see in commit
 * See https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
+* Code Owner Rule: Per code area (=label) at least two responsible maintainer (thus, there likely is always sb. to review or be available for help)
 
 # Code of Conduct
