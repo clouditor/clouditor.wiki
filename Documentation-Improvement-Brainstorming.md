@@ -28,8 +28,8 @@
 * More text
 
 # Git and Github things
-* Commit naming: <Verb in presence>, max 50 chars
-* I would like scope prefix: <Scope>:<Verb>... but others not since we use labels but these labels you can't see in main commit
+* Commit naming: \<Verb in presence\>, max 50 chars
+* I would like scope prefix: \<Scope\>:\<Verb\>... but others not since we use labels but these labels you can't see in main commit
 * See https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
 * Code Owner Rule: Per code area (=label) at least two responsible maintainer (thus, there likely is always sb. to review or be available for help)
 * Nicely welcome first time issuer/PRs/Discussion/...
