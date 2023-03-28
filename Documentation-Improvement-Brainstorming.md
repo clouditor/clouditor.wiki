@@ -2,6 +2,7 @@
 * "Struct XXX has methods on both value and pointer receivers. Such usage is not recommended by the Go Documentation."
 * svc as abbreviation for `Service` struct
 * No exported struct should start with the package name to avoid repetition
+* Maybe say something like "We follow Best Practices like Effective Go and XXX except the points above/below". Or we list everything from effective go that is important to us and mention effective go. Or List of conventions and say "if unsure use effective go and XXX conventions" 
 
 # Architecture.md
 * Description of the general architecture structure
