@@ -20,4 +20,9 @@
 * Add pictures (UI)
 * More text
 
+# Git and Github things
+* Commit naming: <Verb in presence>, max 50 chars
+* I would like scope prefix: <Scope>:<Verb>... but others not since we use labels but these labels you can't see in commit
+* See https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
+
 # Code of Conduct
