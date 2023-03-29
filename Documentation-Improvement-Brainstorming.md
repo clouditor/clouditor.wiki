@@ -1,4 +1,5 @@
 # Convention.md
+* If discussion about code stuff occurs you can refer to this page since we agreed on it
 * "Struct XXX has methods on both value and pointer receivers. Such usage is not recommended by the Go Documentation."
 * svc as abbreviation for `Service` struct
 * e for evidecne
