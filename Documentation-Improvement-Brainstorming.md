@@ -10,6 +10,7 @@
 * Structure in go file: first structs and then functions. Helper functions directly after function under help or completely at the end of the file?
 * Sorting of imports. 2 Groups vs 3 groups? This would be nice: 1. core library dependencies 2. Clouditor dependencies 3. external dependencies? (But goimports with grouping sorts 1. core 2. external 3. Clouditor)
 * branch naming
+* Clarify why we generate API files and push them to repo
 
 # Architecture.md
 * Description of the general architecture structure
