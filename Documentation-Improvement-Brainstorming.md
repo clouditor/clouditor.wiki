@@ -28,6 +28,7 @@
 * Deployment comprise the usage with UI (and maybe Codyze in the future)
 
 # API Readme
+* [Each API directory should have the following standard layout: ...  README.md - The general information about the API service](https://cloud.google.com/apis/design/directory_structure)
 * Description about the usage of external tools connecting to Clouditor
 * Via gRPC
 * Via gateway (at rest)
