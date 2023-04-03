@@ -16,6 +16,7 @@
     * Naming for test case names (table tests)
     * Structure of table tests
     * Where to store Consts, mocks ect. and when to store them only locally
+* Proto: Ordering of imports
 
 # Architecture.md
 * Description of the general architecture structure
