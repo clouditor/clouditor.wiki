@@ -17,6 +17,7 @@
     * Structure of table tests
     * Where to store Consts, mocks ect. and when to store them only locally
 * Proto: Ordering of imports
+* Errors in separate errors.go files
 
 # Architecture.md
 * Description of the general architecture structure
