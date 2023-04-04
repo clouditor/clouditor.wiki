@@ -20,6 +20,7 @@
 * Proto: Indexing of properties
 * Proto: Ordering of fields
 * Errors in separate errors.go files
+    * maybe also the error messages with its verbs? ([Link](https://github.com/clouditor/clouditor/discussions/438))
 
 # Architecture.md
 * Description of the general architecture structure
