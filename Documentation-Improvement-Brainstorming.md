@@ -41,6 +41,7 @@
 # Main README
 * Add pictures (UI)
 * More text
+* Change about message? ("The Clouditor is a tool to support continuous cloud assurance. Developed by Fraunhofer AISEC.")
 
 # Git and Github things
 * Commit naming: \<Verb in presence\>, max 50 chars
