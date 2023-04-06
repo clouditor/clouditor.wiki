@@ -21,6 +21,7 @@
 * Proto: Ordering of fields
 * Errors in separate errors.go files
     * maybe also the error messages with its verbs? ([Link](https://github.com/clouditor/clouditor/discussions/438))
+* Rego: How to set Rego fields (when a metric is applied)
 
 # Architecture.md
 * Description of the general architecture structure
