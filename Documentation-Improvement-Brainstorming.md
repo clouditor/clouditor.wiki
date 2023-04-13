@@ -21,7 +21,9 @@
 * Proto: Ordering of fields
 * Errors in separate errors.go files
     * maybe also the error messages with its verbs? ([Link](https://github.com/clouditor/clouditor/discussions/438))
-* Rego: How to set Rego fields (when a metric is applied. Nil vs empty)
+* Metrics:
+    * Rego: How to set Rego fields (when a metric is applied. Nil vs empty)
+    * File naming scheme, e.g. SCOPE_ADJ_XXX (crypto_encrypted_storage)
 
 # Architecture.md
 * Description of the general architecture structure
