@@ -23,7 +23,7 @@
     * maybe also the error messages with its verbs? ([Link](https://github.com/clouditor/clouditor/discussions/438))
 * Metrics:
     * Rego: How to set Rego fields (when a metric is applied. Nil vs empty)
-    * File naming scheme, e.g. SCOPE_ADJ_XXX (crypto_encrypted_storage)
+    * File naming scheme, e.g. SCOPE_ADJ_XXX (crypto_encrypted_storage). Or maybe include sth. related to Ontology, e.g. overarching sec feature
 
 # Architecture.md
 * Description of the general architecture structure
