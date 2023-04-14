@@ -1,5 +1,6 @@
 # Conventions.md
 * If discussion about code stuff occurs you can refer to this page since we agreed on it
+* unexported struct/variable naming of acronyms: all lower case (e.g., jwks, url) vs first letter low and rest upper case (jWKS, uRL) 
 * "Struct XXX has methods on both value and pointer receivers. Such usage is not recommended by the Go Documentation."
 * svc as abbreviation for `Service` struct
 * e for evidecne
