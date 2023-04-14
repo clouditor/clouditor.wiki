@@ -8,7 +8,9 @@
 * No exported struct should start with the package name to avoid repetition
 * Maybe say something like "We follow Best Practices like Effective Go and XXX except the points above/below". Or we list everything from effective go that is important to us and mention effective go. Or List of conventions and say "if unsure use effective go and XXX conventions"
 * Structure in go file: first structs and then functions. Helper functions directly after function under help or completely at the end of the file?
-* Sorting of imports. 2 Groups vs 3 groups? This would be nice: 1. core library dependencies 2. Clouditor dependencies 3. external dependencies? (But goimports with grouping sorts 1. core 2. external 3. Clouditor)
+* Imports:
+    * Sorting of imports. 2 Groups vs 3 groups? This would be nice: 1. core library dependencies 2. Clouditor dependencies 3. external dependencies? (But goimports with grouping sorts 1. core 2. external 3. Clouditor)
+    * alias with underscore (as opposed to go convention with all lower case)
 * branch naming
 * Clarify why we generate API files and push them to repo
 * Tests:
