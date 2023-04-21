@@ -57,3 +57,8 @@
 * Nicely welcome first time issuer/PRs/Discussion/...
 
 # Code of Conduct
+
+# Glossary
+* AWS Amazon Web Services
+* Az Azure
+* ...
