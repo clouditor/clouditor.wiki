@@ -17,8 +17,10 @@
 * Tests:
     * Naming scheme for test function
     * Naming for test case names (table tests)
+    * Ordering of test cases, e.g. happy paths first, then errors vs returning point in function (unit/table tests)
     * Structure of table tests
     * Where to store Consts, mocks ect. and when to store them only locally
+    * Ordering of tests should follow Ordering of functions to test (unit tests)
 * Proto: Ordering of imports
 * Proto: Indexing of properties
 * Proto: Ordering of fields
