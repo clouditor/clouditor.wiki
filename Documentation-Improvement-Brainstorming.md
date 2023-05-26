@@ -39,6 +39,9 @@
 * Maybe this will be added to main README
 * Deployment comprise the usage with UI (and maybe Codyze in the future)
 
+# Development.md (or sth. similar)
+* How to import proto files in different IDEs (IDEA and Code)
+
 # API Readme
 * [Each API directory should have the following standard layout: ...  README.md - The general information about the API service](https://cloud.google.com/apis/design/directory_structure)
 * Description about the usage of external tools connecting to Clouditor
